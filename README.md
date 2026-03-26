@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🩸 BloodConnect — Flutter App
 
 A beautiful blood donation community app built in Flutter, matching the provided UI design.
@@ -59,3 +60,6 @@ flutter run
 | Text Dark | `#1A1A2E` | Headings |
 | Green | `#27AE60` | Available status, lives saved |
 | Amber | `#F39C12` | Health checkup, badges |
+=======
+# flutter_project_blood_donation-app
+>>>>>>> ad0c2eec66e5977c82f631103d5401da7c3827a1
